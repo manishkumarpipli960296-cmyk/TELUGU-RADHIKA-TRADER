@@ -25,13 +25,29 @@ border-bottom:1px solid #25394e;
 text-align:center;
 }
 
+/* LOGO IMAGE CSS */
+
+.logo-section{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:12px;
+}
+
+.logo-section img{
+width:65px;
+height:65px;
+object-fit:contain;
+border-radius:50%;
+}
+
 .logo{
 font-size:25px;
 font-weight:bold;
 color:#36e7a4;
 }
 
-/* IMAGE SECTION CSS START */
+/* IMAGE SECTION CSS */
 
 .image-section{
 width:90%;
@@ -55,8 +71,6 @@ color:#aebdce;
 margin-top:12px;
 font-size:14px;
 }
-
-/* IMAGE SECTION CSS END */
 
 .hero{
 text-align:center;
@@ -242,23 +256,33 @@ h1{font-size:33px}
 <body>
 
 <header>
+
+<!-- LOGO IMAGE SECTION START -->
+
+<div class="logo-section">
+
+<img src="task.jpg" alt="Task Review Logo">
+
 <div class="logo">TASK REVIEW EARNING</div>
+
+</div>
+
+<!-- LOGO IMAGE SECTION END -->
+
 </header>
 
-<!-- IMAGE SECTION START -->
+<!-- MAIN IMAGE SECTION -->
 
 <section class="image-section">
 
 <img
-src="task.jpg"
+src="earning-banner.jpg"
 alt="Online Task Earning"
 >
 
 <p>Explore Online Task Opportunities</p>
 
 </section>
-
-<!-- IMAGE SECTION END -->
 
 <section class="hero">
 
